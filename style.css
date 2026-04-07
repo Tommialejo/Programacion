@@ -1,0 +1,17 @@
+.cajaPrincipal{
+    display: flex;
+    background-color: #fff; 
+}
+.cajaTarjeta{
+    background-color: #4fa51e;
+    width: 30%;
+}
+h2{
+    background-color: #4fa51e;
+}
+.textosColumna{
+    background-color: #fff;
+}
+.cajaTexto{
+    background-color: #fff;
+}
