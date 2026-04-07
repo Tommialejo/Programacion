@@ -1,10 +1,19 @@
 .cajaPrincipal{
     display: flex;
-    background-color: #fff; 
+    background-color: #fff;
+    flex-wrap: wrap;
+    justify-content: space-evenly; 
 }
 .cajaTarjeta{
     background-color: #4fa51e;
     width: 30%;
+}
+.cajaTexto{
+    background-color: #4fa51e;
+    display: flex;
+    overflow: visible;
+    overflow: hidden;
+    height: 200px;
 }
 h2{
     background-color: #4fa51e;
